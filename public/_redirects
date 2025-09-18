@@ -1,0 +1,6 @@
+/manifest.webmanifest    /manifest.webmanifest   200
+/service-worker.js       /service-worker.js      200
+/_next/*                 /_next/:splat           200
+/icons/*                 /icons/:splat           200
+/placeholder-logo.png    /placeholder-logo.png   200
+/*                       /index.html             200
